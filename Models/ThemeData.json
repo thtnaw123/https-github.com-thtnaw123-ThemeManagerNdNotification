@@ -1,0 +1,17 @@
+{
+  "theme":
+  [
+      {
+          "elementName":"label",
+          "fontSize": 16,
+          "textColor": "white",
+          "backgroundColor": "black",
+      },
+      {
+          "elementName":"button",
+          "fontSize": 14,
+          "textColor": "black",
+          "backgroundColor": "white",
+      }
+  ]
+}

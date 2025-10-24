@@ -1,0 +1,40 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "go to theme" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "am-ET" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ወደ ጭብጥ ይሂዱ"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "go to theme"
+          }
+        }
+      }
+    },
+    "my app" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "am-ET" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "የእኔ መተግበሪያ"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is my app"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
